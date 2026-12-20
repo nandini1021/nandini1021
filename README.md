@@ -49,7 +49,7 @@ I enjoy building practical software solutions, intelligent automation workflows 
 
 | Project | Description |
 |---|---|
-| AI Voice Receptionist | AI-powered voice agent with call analytics, transcripts and automated escalation alerts. |
+| [AI Voice Receptionist](https://github.com/nandini1021/ai-voice-receptionist) | Hospitality AI receptionist and call analytics dashboard. [Live Dashboard Demo](https://ai-voice-receptionist-beta-two.vercel.app/) |
 | Lead Generation & Outreach | Automated lead collection, email outreach and performance monitoring. |
 | Hospitality Automation | Customer engagement workflows, performance reporting and VIP booking alerts. |
 | Real Estate Frontend | Developing a modern, user-facing real estate website. |
